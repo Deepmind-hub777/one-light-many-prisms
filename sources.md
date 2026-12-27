@@ -47,3 +47,23 @@
 - <https://www.bible.com/th/bible/174/EPH.2.8.THSV11>
 - <https://www.bible.com/bible/174/1co.15.3-4.THSV11>
 - <https://www.bible.com/bible/174/jhn.11.25>
+
+## 暹罗之声 · v1.1
+
+[按讲次查阅](voices/README.md)。经典采用泰译，现代讲述按各传承标注。法身寺与弟子机构材料用于说明其自述，宗教体验未作独立史实认定。
+
+- [佛使比丘｜人语与法语](https://www.pagoda.or.th/buddhadasa/2532-3-5.html)
+- [巴育尊者｜布施、持戒与修习](https://www.watnyanaves.net/th/book-reading/219/4)
+- [阿姜查｜水流与执取](https://ajahnchah.org/thai/Freedom.php)
+- [阿姜曼｜《มุตโตทัย》（暂译《解脱的开端》）讲记整理史](https://khoon.msu.ac.th/_dir/fulltext/2022/10/Kusuma_Soommat65.pdf#page=53)
+- [《箭经》SN 36.6](https://84000.org/tipitaka/pitaka_item/m_siri.php?B=18&fontsz=0&siri=200)
+- [《无我相经》SN 22.59](https://84000.org/tipitaka/attha/m_siri.php?B=17&fontsz=0&siri=59)
+- [《善生经》DN 31](https://84000.org/tipitaka/attha/m_siri.php?B=11&bgc=10&siri=8)
+- [舍利弗答涅槃之问 SN 38.1](https://84000.org/tipitaka/pitaka_item/m_read.php?A=9344&B=18&fontsz=0)
+- [《洞察经》AN 6.63](https://84000.org/tipitaka/pitaka_item/v.php?A=9700&B=22&Z=9753&pagebreak=1)
+- [詹·孔诺雍｜《อยู่กับยาย》（暂译《与奶奶在一起》）页 240](https://www.dmc.tv/ebook/165/15406)
+- [法身基金会｜詹老奶奶师父传记](https://zhs.dhammakaya.net/about-us/masters/the-master-nun/)
+- [法身基金会｜从静坐中心到法身寺](https://en.dhammakaya.net/about-us/temple/)
+- [詹老奶奶教导选录｜佛历 2523 年 8 月 17 日](https://www.dmc.tv/card/13550)
+- [台湾法身寺｜证入佛法为首要](https://www.dmctw.org/mentor-khun-yay-ajahns-teaching/)
+- [詹老奶奶教导选录｜姊妹与田产](https://www.dmc.tv/card/13866)
