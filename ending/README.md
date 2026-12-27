@@ -1,4 +1,4 @@
-[课程首页](../README.md) · [第19讲](../course/19.md) · [投影第31–33页](../voices/slides.pdf#page=31)
+[课程首页](../README.md) · [第19讲](../course/19.md) · [投影第36–38页](../voices/slides.pdf#page=36)
 
 # 从清晨到黄昏
 

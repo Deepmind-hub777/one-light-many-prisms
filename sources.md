@@ -67,3 +67,11 @@
 - [詹老奶奶教导选录｜佛历 2523 年 8 月 17 日](https://www.dmc.tv/card/13550)
 - [台湾法身寺｜证入佛法为首要](https://www.dmctw.org/mentor-khun-yay-ajahns-teaching/)
 - [詹老奶奶教导选录｜姊妹与田产](https://www.dmc.tv/card/13866)
+
+## [茶桌人物 · 生平与作品](voices/people.md)
+
+- 佛使比丘　[解脱园出版物·作者小传](https://www.suanmokkh.org/system/books/files/000/000/014/original/Buddhadasa-Concerning-birth.pdf?1599462125=#page=32) · [佛使比丘泰文讲录·词义问题](https://www.pagoda.or.th/buddhadasa/2532-3-5.html)
+- 巴育尊者　[寺院出版物·作者简介](https://www.watnyanaves.net/uploads/File/books/pdf/the_pali_canon_what_a_buddhist_must_know_thai-eng.pdf#page=154) · [巴育·如何面对过去的业](https://www.watnyanaves.net/th/book-reading/473/6) · [巴育·布施与修习](https://www.watnyanaves.net/th/book-reading/219/4)
+- 阿姜查　[阿姜查传记](https://www.ajahnchah.org/biography/) · [《林中一棵树》·生平](https://ajahnchah.org/pdf/tree-forest.pdf#page=4) · [阿姜查泰文讲录·水流之喻](https://ajahnchah.org/thai/Freedom.php)
+- 阿姜曼　[《解脱之心》英译导言·诗稿与笔录](https://www.dhammatalks.org/books/HeartReleased/Section0003.html) · [摩诃布瓦·阿姜曼修行传](https://forestdhamma.org/ebooks/english/pdf/Acariya_Mun__A_Spiritual_Biography.pdf#page=19) · [泰文研究·讲记整理史](https://khoon.msu.ac.th/_dir/fulltext/2022/10/Kusuma_Soommat65.pdf#page=53)
+- 詹·孔诺雍老奶奶　[法身基金会·生平](https://en.dhammakaya.net/the-106th-birthday-anniversary-of-master-nun-chand-khonnokyoong/) · [法身基金会·建寺经过](https://en.dhammakaya.net/about-us/temple/) · [法身传统·寻父记述](https://zhs.dhammakaya.net/about-us/masters/the-master-nun/) · [泰文教导·分田与照料](https://www.dmc.tv/card/13866)

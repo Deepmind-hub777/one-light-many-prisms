@@ -15,6 +15,8 @@
 
 [十九讲对话索引](voices/README.md) · [投影 PPTX 与讲员备注](voices/slides.pptx) · [投影 PDF](voices/slides.pdf) · [研习册 PDF](voices/guide.pdf)
 
+[茶桌边的五位来客](voices/people.md) · 人物投影第31–35页，研习第22–26页，尾声第36–38页。
+
 附原课第13–18讲泰中对读，投影第20–30页、研习册第20–21页。
 
 前十九页与讲次相同。请与下方三部原版并用。可从[詹老奶奶与照料母亲的妹妹](course/15.md)或[一瓶水](course/19.md)开始。模拟对白未经过泰籍讲员逐句审校。
