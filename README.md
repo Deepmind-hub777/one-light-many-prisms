@@ -3,7 +3,7 @@
 
 > 基督是光，万族是棱镜，教会也在光的照耀之下。
 
-[先读课间茶点《我们在太平洋见》](tea/README.md) · [插画集](art/README.md) · [参考资料](sources.md)
+[讲员入口 · 课程使用指南与十周排课表](TEACHING_GUIDE.md) · [先读课间茶点《我们在太平洋见》](tea/README.md) · [插画集](art/README.md) · [参考资料](sources.md)
 
 一位佛教朋友说，「你从山那边爬，我从山这边爬，咱们山顶上见。」
 
